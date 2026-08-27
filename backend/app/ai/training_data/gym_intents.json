@@ -1,0 +1,188 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey", "good morning", "good afternoon", "good evening",
+        "hi there", "hello there", "hey there", "howdy", "what's up", "sup"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "goodbye", "see you", "see ya", "later", "take care",
+        "bye bye", "good bye", "cya", "gtg", "gotta go"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "help", "help me", "what can you do", "how can you help",
+        "what services", "menu", "options", "what do you offer"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "gym_registration",
+      "patterns": [
+        "join the gym", "sign up", "register", "become a member", "enroll",
+        "i want to join", "how do i join", "membership registration",
+        "new membership", "create membership", "start membership",
+        "book a membership", "get a membership", "sign me up",
+        "book monthly plan", "book quarterly plan", "book annual plan",
+        "i want monthly plan", "i want quarterly plan", "i want annual plan",
+        "i want monthly membership", "i want quarterly membership", "i want annual membership",
+        "get monthly membership", "get quarterly membership", "get annual membership",
+        "subscribe monthly", "subscribe quarterly", "subscribe annual",
+        "buy monthly plan", "buy quarterly plan", "buy annual plan",
+        "monthly plan please", "quarterly plan please", "annual plan please",
+        "take monthly plan", "take quarterly plan", "take annual plan"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "membership_plans",
+      "patterns": [
+        "membership plans", "what plans", "show plans", "available plans",
+        "types of membership", "membership options", "subscription plans",
+        "what memberships do you have", "list memberships"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "membership_price",
+      "patterns": [
+        "how much", "price", "cost", "fees", "charges", "rate",
+        "membership price", "membership cost", "how much is membership",
+        "what's the price", "pricing"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "membership_status",
+      "patterns": [
+        "my membership", "membership status", "check membership", "am i a member",
+        "membership details", "show my membership", "when does my membership expire",
+        "membership expiry", "is my membership active"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "renew_membership",
+      "patterns": [
+        "renew", "renew membership", "extend membership", "continue membership",
+        "renewal", "i want to renew", "extend my membership", "renew subscription"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "cancel_membership",
+      "patterns": [
+        "cancel membership", "cancel subscription", "end membership", "stop membership",
+        "i want to cancel", "terminate membership", "unsubscribe"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "personal_training",
+      "patterns": [
+        "personal trainer", "personal training", "pt session", "one on one training",
+        "i want a trainer", "need a trainer", "private training", "pt",
+        "hire a trainer", "get a trainer"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "trainer_information",
+      "patterns": [
+        "trainers", "who are the trainers", "trainer info", "trainer details",
+        "available trainers", "list trainers", "show trainers", "about trainers"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "workout_plan",
+      "patterns": [
+        "workout plan", "exercise plan", "training plan", "fitness plan",
+        "create workout", "suggest workout", "workout routine", "exercise routine",
+        "what exercises", "workout recommendation", "exercise recommendation"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "diet_plan",
+      "patterns": [
+        "diet plan", "nutrition plan", "meal plan", "food plan",
+        "what should i eat", "diet recommendation", "nutrition advice",
+        "healthy eating", "diet tips"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "gym_timings",
+      "patterns": [
+        "gym timings", "opening hours", "what time", "when open", "when close",
+        "gym hours", "operating hours", "timing", "schedule", "open time", "close time"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "gym_location",
+      "patterns": [
+        "where is gym", "gym location", "address", "gym address", "where are you located",
+        "location", "directions", "how to reach", "find gym"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "attendance",
+      "patterns": [
+        "my attendance", "check in", "attendance record", "how many times",
+        "attendance history", "gym visits", "visit history", "check attendance"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "select_monthly",
+      "patterns": [
+        "monthly", "1 month", "one month", "month plan", "monthly plan",
+        "30 days", "monthly membership"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "select_quarterly",
+      "patterns": [
+        "quarterly", "3 months", "three months", "quarter plan", "quarterly plan",
+        "90 days", "quarterly membership"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "select_annual",
+      "patterns": [
+        "annual", "yearly", "1 year", "one year", "12 months", "year plan",
+        "annual plan", "yearly plan", "annual membership"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "confirm_yes",
+      "patterns": [
+        "yes", "yeah", "yep", "sure", "ok", "okay", "confirm", "yes please",
+        "definitely", "absolutely", "i confirm", "proceed", "go ahead", "do it"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "confirm_no",
+      "patterns": [
+        "no", "nope", "nah", "cancel", "never mind", "no thanks", "don't",
+        "not now", "maybe later", "stop"
+      ],
+      "responses": []
+    }
+  ]
+}

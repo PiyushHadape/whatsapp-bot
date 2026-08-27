@@ -1,0 +1,226 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey", "good morning", "good afternoon", "good evening",
+        "hi there", "hello there", "hey there", "howdy", "what's up"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "goodbye", "see you", "see ya", "later", "take care",
+        "bye bye", "good bye", "cya"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "help", "help me", "what can you do", "how can you help",
+        "what services", "options"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "restaurant_menu",
+      "patterns": [
+        "show menu", "see menu", "full menu", "view menu",
+        "what's on the menu", "food menu", "list items",
+        "what do you serve", "show me the menu", "menu please",
+        "all items", "show food"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "food_search",
+      "patterns": [
+        "do you have", "is there", "looking for", "search for",
+        "find", "show me", "any", "how much is", "price of",
+        "what is the price", "do you sell",
+        "show beverages", "show drinks", "show desserts", "show starters",
+        "show main course", "show appetizers", "show soups",
+        "beverages", "drinks", "desserts", "starters", "appetizers",
+        "main course", "soups", "sides", "snacks",
+        "show me starters", "show me desserts", "show me beverages",
+        "what beverages", "what drinks", "what desserts"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "food_recommendation",
+      "patterns": [
+        "recommend", "suggest", "what's good", "best dish", "popular",
+        "what do you recommend", "suggestion", "chef special", "specialty",
+        "today's special", "todays offer"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "vegetarian_food",
+      "patterns": [
+        "vegetarian", "veg food", "veg options", "no meat", "meatless",
+        "veg menu", "vegetarian options", "veg dishes", "veggie options",
+        "show vegetarian", "list vegetarian", "veg items",
+        "pure veg", "only veg", "vegetarian food"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "non_vegetarian_food",
+      "patterns": [
+        "non vegetarian", "non veg", "non veg options", "meat dishes",
+        "non veg menu", "show non veg", "non veg items"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "spicy_food",
+      "patterns": [
+        "spicy", "hot food", "spicy food", "extra spicy", "chili",
+        "spicy options", "something spicy", "hot dishes"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "place_order",
+      "patterns": [
+        "order", "order 1", "order 2", "order 3",
+        "order one", "order two", "order three",
+        "place order", "i want to order", "can i order",
+        "add to order", "i'll have", "i'll take", "get me", "give me",
+        "i want a", "i want one", "i want two", "i want three",
+        "add a", "add one", "add two", "add three",
+        "order veggie burger", "order pizza", "order burger",
+        "order chicken", "order salad", "order steak",
+        "i want pizza", "i want burger", "i want chicken",
+        "i want veggie", "i want salad", "i want fries",
+        "add pizza", "add burger", "add coke", "add cola",
+        "add chicken", "add salad", "add fries",
+        "i'll take pizza", "i'll take burger",
+        "get me a pizza", "get me a burger",
+        "give me pizza", "give me burger",
+        "one pizza", "two burgers", "three cokes",
+        "place an order for me", "i want to place an order",
+        "order for delivery", "order for takeaway"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "remove_from_order",
+      "patterns": [
+        "remove", "remove from order", "remove item", "delete item",
+        "take out", "remove pizza", "remove burger", "remove chicken",
+        "remove paneer", "remove tikka", "remove biryani",
+        "don't want", "remove that", "remove last item",
+        "hatao", "nikal do", "cancel item"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "modify_order",
+      "patterns": [
+        "change order", "modify order", "update order", "edit order",
+        "change quantity", "add more"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "cancel_order",
+      "patterns": [
+        "cancel order", "cancel my order", "cancel entire order",
+        "delete order", "cancel everything", "clear order"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "order status", "where is my order", "track order",
+        "order update", "when will my order", "is my order ready",
+        "track my order", "delivery status"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "order_history",
+      "patterns": [
+        "order history", "previous orders", "past orders", "my orders",
+        "what did i order", "last order", "recent orders"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "table_booking",
+      "patterns": [
+        "book table", "reserve table", "table reservation", "book a table",
+        "reservation", "i want to book", "table for"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "reservation_status",
+      "patterns": [
+        "reservation status", "my reservation", "check reservation",
+        "booking status", "is my table booked"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "restaurant_timings",
+      "patterns": [
+        "timings", "opening hours", "what time", "when open", "when close",
+        "hours", "operating hours", "schedule"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "restaurant_location",
+      "patterns": [
+        "where", "location", "address", "how to reach", "directions",
+        "where are you"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "delivery_information",
+      "patterns": [
+        "delivery", "do you deliver", "delivery time", "home delivery",
+        "delivery charges", "delivery area"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "view_current_order",
+      "patterns": [
+        "current order", "my cart", "what's in my order", "show order",
+        "view order", "order details", "view cart",
+        "show my cart", "view my cart", "show my order", "view my order",
+        "show my current order", "what is in my order", "order summary",
+        "cart dikhao", "mera cart dikhao", "mera order dikhao",
+        "order mein kya hai", "cart mein kya hai", "mera cart",
+        "order dikhao", "cart dekho"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "confirm_yes",
+      "patterns": [
+        "yes", "yeah", "yep", "sure", "ok", "okay", "confirm", "yes please",
+        "definitely", "absolutely", "proceed", "go ahead", "confirm order",
+        "place it", "do it"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "confirm_no",
+      "patterns": [
+        "no", "nope", "nah", "cancel", "never mind", "no thanks",
+        "not now", "maybe later"
+      ],
+      "responses": []
+    }
+  ]
+}

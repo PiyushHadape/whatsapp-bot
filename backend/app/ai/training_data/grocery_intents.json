@@ -1,0 +1,218 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey", "good morning", "good afternoon", "good evening",
+        "hi there", "hello there", "hey there"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "goodbye", "see you", "see ya", "later", "take care"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "help", "help me", "what can you do", "how can you help",
+        "what services", "options"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "product_search",
+      "patterns": [
+        "do you have", "looking for", "find", "search", "where is",
+        "show me", "is there", "do you sell",
+        "show me fruits", "show fruits", "show vegetables",
+        "what fruits", "what vegetables", "available fruits",
+        "available vegetables", "fruits and vegetables",
+        "show me available", "what do you have",
+        "show dairy", "show beverages", "show snacks",
+        "show grains", "show pantry", "show meat",
+        "show products", "show all products", "available products",
+        "show available products", "what products", "list products",
+        "show items", "show all items", "what items",
+        "what all do you have", "show everything"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "product_availability",
+      "patterns": [
+        "available", "in stock", "is it available", "stock", "availability",
+        "check stock"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "product_price",
+      "patterns": [
+        "price", "how much", "cost", "what's the price", "pricing",
+        "rate", "rates", "how much is", "price of", "show me the rates",
+        "show rates", "what are the rates", "how much for", "price list"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "add_to_cart",
+      "patterns": [
+        "add to cart", "add", "put in cart", "add this",
+        "get me", "i'll take", "buy",
+        "add 1", "add 2", "add 3", "add 5",
+        "add one", "add two", "add three",
+        "add bananas", "add milk", "add rice", "add eggs", "add bread",
+        "add sugar", "add oil", "add butter", "add chicken", "add tea",
+        "add coffee", "add salt", "add flour", "add oats",
+        "i want bananas", "i want milk", "i want rice", "i want eggs",
+        "i need milk", "i need rice", "i need eggs", "i need bread",
+        "get me bananas", "get me milk", "get me rice",
+        "add 2 bananas", "add 5 kg rice", "add 1 liter milk",
+        "add 2 eggs", "add 3 apples", "add 1 bread",
+        "put rice in cart", "put milk in cart",
+        "i want 2 bananas", "i want 5 kg rice", "i want 1 milk",
+        "buy rice", "buy milk", "buy eggs", "buy bananas"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "remove_from_cart",
+      "patterns": [
+        "remove", "remove from cart", "delete", "take out", "don't want",
+        "remove this", "cancel item", "remove rice", "remove milk",
+        "remove bananas", "remove eggs"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "update_cart",
+      "patterns": [
+        "change quantity", "update quantity", "modify cart", "update cart",
+        "change amount"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "view_cart",
+      "patterns": [
+        "my cart", "show cart", "view cart", "what's in my cart",
+        "cart items", "show my cart", "cart"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "clear_cart",
+      "patterns": [
+        "clear cart", "empty cart", "remove all", "delete all",
+        "start over", "clear everything"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "place_order",
+      "patterns": [
+        "place order", "checkout", "order now", "buy now", "complete order",
+        "confirm order", "proceed to checkout", "place my order",
+        "i want to checkout", "ready to checkout"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "cancel_order",
+      "patterns": [
+        "cancel order", "cancel my order", "don't want order",
+        "cancel delivery"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "order status", "where is my order", "track order", "delivery status",
+        "when will my order arrive", "order update"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "order_history",
+      "patterns": [
+        "order history", "previous orders", "past orders", "my orders",
+        "what did i order", "last order"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "repeat_order",
+      "patterns": [
+        "repeat order", "order again", "same order", "reorder",
+        "order last items"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "product_recommendation",
+      "patterns": [
+        "recommend", "suggest", "what's good", "popular products",
+        "best sellers", "trending"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "grocery_list",
+      "patterns": [
+        "grocery list", "shopping list", "create list", "my list",
+        "weekly list", "monthly list"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "budget_shopping",
+      "patterns": [
+        "budget", "cheap", "affordable", "low price", "deals",
+        "discounts", "offers", "sale"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "delivery_information",
+      "patterns": [
+        "delivery", "delivery time", "when will it arrive",
+        "delivery charges", "shipping"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "category_browse",
+      "patterns": [
+        "categories", "show categories", "product categories",
+        "browse", "all categories", "browse products",
+        "fruits", "vegetables", "dairy", "eggs", "grains",
+        "cereals", "beverages", "snacks", "meat", "seafood",
+        "pantry", "staples", "show all", "what categories",
+        "fruits and vegetables", "meat and seafood"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "confirm_yes",
+      "patterns": [
+        "yes", "yeah", "yep", "sure", "ok", "okay", "confirm",
+        "proceed", "go ahead", "do it", "yes please", "absolutely",
+        "definitely", "place it"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "confirm_no",
+      "patterns": [
+        "no", "nope", "nah", "cancel", "never mind", "no thanks",
+        "not now", "maybe later", "stop"
+      ],
+      "responses": []
+    }
+  ]
+}
